@@ -27,6 +27,8 @@ export interface ContactInfo {
   lastName: string
   initials: string
   title: string
+  /** Status pill above the hero name, e.g. current role(s). */
+  badge: string
   /** Short rotating phrases for the hero subtitle. */
   roles: string[]
   tagline: string
@@ -112,6 +114,8 @@ export interface Project {
   featured?: boolean
   /** Optional accolade badge, e.g. "Published · SPIE 2025". */
   award?: string
+  /** Optional lifecycle chip, e.g. "Launching on iOS" or "In development". */
+  status?: string
   tags: string[]
   highlights: string[]
   caseStudy: ProjectCaseStudy

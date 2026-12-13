@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowUpRight, Award, CircleCheck, ExternalLink, Sparkles } from 'lucide-react'
+import { ArrowUpRight, Award, CircleCheck, ExternalLink, Rocket, Sparkles } from 'lucide-react'
 import { projects } from '../data/resume'
 import type { Project } from '../types'
 import { Container } from './ui/Container'
@@ -7,6 +7,15 @@ import { Modal } from './ui/Modal'
 import { Reveal } from './ui/Reveal'
 import { SectionHeading } from './ui/SectionHeading'
 import { Tag } from './ui/Tag'
+
+function StatusChip({ status }: { status: string }) {
+  return (
+    <span className="inline-flex items-center gap-1 rounded-full border border-line-strong px-2 py-0.5 text-[0.68rem] font-medium text-ink">
+      <Rocket size={11} className="text-accent" />
+      {status}
+    </span>
+  )
+}
 
 function ProjectCard({
   project,
@@ -43,6 +52,7 @@ function ProjectCard({
           </span>
         )}
         {project.org && <span className="text-sm text-faint">{project.org}</span>}
+        {project.status && <StatusChip status={project.status} />}
         {project.featured && (
           <span className="inline-flex items-center gap-1 rounded-full border border-accent/30 bg-accent/10 px-2 py-0.5 text-[0.68rem] font-medium text-accent">
             <Sparkles size={11} />
@@ -84,6 +94,11 @@ function CaseStudy({ project }: { project: Project }) {
       <h3 id="project-modal-title" className="mt-2 font-heading text-2xl text-ink">
         {project.title}
       </h3>
+      {project.status && (
+        <div className="mt-2">
+          <StatusChip status={project.status} />
+        </div>
+      )}
       <p className="mt-3 leading-relaxed text-muted">{project.blurb}</p>
 
       <div className="mt-5 flex flex-wrap gap-2">
@@ -177,7 +192,7 @@ export function Projects() {
               Selected <span className="text-accent">work</span>
             </>
           }
-          description="A mix of production platforms, applied-AI prototypes, and things I've built for the fun of solving the problem. Tap any card for the full case study."
+          description="A mix of products I've founded, production platforms, applied-AI prototypes, and things I've built for the fun of solving the problem. Tap any card for the full case study."
         />
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2">

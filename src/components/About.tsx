@@ -22,8 +22,8 @@ export function About() {
           eyebrow="about"
           title={
             <>
-              Engineer working across{' '}
-              <span className="text-accent">fullstack, cloud &amp; applied AI</span>
+              Engineer and founder working across{' '}
+              <span className="text-accent">fullstack, mobile, cloud &amp; applied AI</span>
             </>
           }
         />
