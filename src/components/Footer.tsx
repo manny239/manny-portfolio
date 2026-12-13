@@ -21,7 +21,8 @@ export function Footer() {
               </span>
             </a>
             <p className="mt-4 text-sm leading-relaxed text-muted">
-              {contact.title} building across fullstack, cloud, and applied AI.
+              {contact.title} and founder building across fullstack, mobile, cloud, and
+              applied AI.
               Always open to interesting problems.
             </p>
             <SocialLinks className="mt-5" />
