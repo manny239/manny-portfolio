@@ -289,7 +289,7 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    company: 'Webster Bank',
+    company: 'Santander US',
     role: 'Software Engineer Intern',
     location: 'Southington, CT',
     start: 'May 2024',
@@ -297,10 +297,11 @@ export const experience: ExperienceItem[] = [
     summary:
       'Automated manual steps in the syndicated-loan process with AI-driven document extraction on AWS.',
     highlights: [
-      'Built AI-driven document-extraction flows on AWS using Microsoft Power Automate and AI Builder, automating manual data entry in the syndicated-loan process.',
-      'Delivered Agile stories across the full SDLC for a syndicated-loan processing release, tracked and prioritized in Jira.',
+      'Built AI-driven document-extraction flows using Microsoft Power Automate and AI Builder to automate manual data entry in the syndicated-loan process.',
+      'Played key role in defining and refining the scope of work needed to be done in epics and creating stories for other developers to take on.',
+      'Contributed to existing team knowledge base on Confluence on the setup procedure for Microsoft Power Automate for early adopters.',
     ],
-    stack: ['AWS', 'Power Automate', 'AI Builder', 'Agile', 'Jira'],
+    stack: ['AWS', 'Power Automate', 'AI Builder', 'Agile', 'Jira', 'Confluence'],
   },
 ]
 
@@ -521,7 +522,7 @@ export const projects: Project[] = [
       'AWS document-extraction automation that removed manual data entry from the syndicated-loan process.',
     category: 'Applied AI · Automation',
     year: '2024',
-    org: 'Webster Bank',
+    org: 'Santander US',
     tags: ['AWS', 'Power Automate', 'AI Builder', 'OCR', 'Automation'],
     highlights: [
       'AI-driven document extraction running on AWS',
